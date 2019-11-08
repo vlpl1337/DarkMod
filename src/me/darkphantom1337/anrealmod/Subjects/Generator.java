@@ -14,8 +14,8 @@ public class Generator {
 
 	private FileManager fm;
 
-	String name, xyz, key, id = "1337:1";
-	int buffer, maxbuffer = 4000, maxout = 25, cmd = 13371;
+	private String name, xyz, key, id = "1337:1";
+	private int buffer, maxbuffer = 4000, maxout = 25, cmd = 13371;
 
 	public Generator(String name, int buffer, String xyz, String key) {
 		name = this.name;
@@ -56,12 +56,28 @@ public class Generator {
 		return key;
 	}
 
-	public ItemStack getItemStack() {
+	public String getId() {
+		return id;
+	}
+	
+	public int getMaxBuffer() {
+		return maxbuffer;
+	}
+
+	public int getMaxOut() {
+		return maxout;
+	}
+	
+	public int getCustomModelData() {
+		return cmd;
+	}
+
+ ItemStack getItemStack() {
 		ItemStack genstack = new ItemStack(Material.IRON_BLOCK, 1);
 		ItemMeta genmeta = genstack.getItemMeta();
 		genmeta.setDisplayName(ChatColor.YELLOW + name);
-		genmeta.setLore(Arrays.asList(new String[] { "", "§7ID: §6" + id, "§7CMD: §6" + cmd,
-				"§7Μΰκρ. αστεπ: §2" + maxbuffer + "Dj", "Μΰκρ.βϋυξδ: §8" + maxout + " Dj/s" }));
+		genmeta.setLore(Arrays.asList(new String[] { "", "Β§7ID: Β§6" + id, "Β§7CMD: Β§6" + cmd,
+				"Β§7ΠΠ°ΠΊΡ. Π±ΡƒΡ„ΠµΡ€: Β§2" + maxbuffer + "Dj", "ΠΠ°ΠΊΡ.Π²Ρ‹Ρ…ΠΎΠ΄: Β§8" + maxout + " Dj/s" }));
 		genmeta.setCustomModelData(13371);
 		genmeta.addItemFlags(ItemFlag.HIDE_PLACED_ON);
 		genmeta.addItemFlags(ItemFlag.HIDE_ATTRIBUTES);
