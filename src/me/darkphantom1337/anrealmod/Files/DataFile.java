@@ -2,6 +2,7 @@ package me.darkphantom1337.anrealmod.Files;
 
 import java.io.File;
 import java.io.IOException;
+import java.util.ArrayList;
 
 import org.bukkit.configuration.file.FileConfiguration;
 import org.bukkit.configuration.file.YamlConfiguration;
@@ -50,5 +51,11 @@ public class DataFile {
 		new YamlConfiguration();
 		filecfg = YamlConfiguration.loadConfiguration(file);
 	}
-	
+
+	public void firstFill() {
+		getDataFile().set("AnrealMod", " File: data.yml || Author: DarkPhantom1337");
+		getDataFile().set("List.Coordinates", new ArrayList<String>());
+
+	}
+
 }
