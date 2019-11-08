@@ -72,7 +72,7 @@ public class Generator {
 		return cmd;
 	}
 
- ItemStack getItemStack() {
+    public ItemStack getItemStack() {
 		ItemStack genstack = new ItemStack(Material.IRON_BLOCK, 1);
 		ItemMeta genmeta = genstack.getItemMeta();
 		genmeta.setDisplayName(ChatColor.YELLOW + name);
