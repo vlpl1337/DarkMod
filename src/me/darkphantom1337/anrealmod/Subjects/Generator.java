@@ -83,6 +83,7 @@ public class Generator {
 		genmeta.addItemFlags(ItemFlag.HIDE_ATTRIBUTES);
 		genmeta.addItemFlags(ItemFlag.HIDE_DESTROYS);
 		genmeta.addItemFlags(ItemFlag.HIDE_ENCHANTS);
+		genstack.setItemMeta(genmeta);
 		return genstack;
 	}
 
