@@ -20,7 +20,18 @@ public class GeneratorGUI {
 		prometa.addItemFlags(ItemFlag.HIDE_DESTROYS);
 		prometa.setCustomModelData(1237);
 		process.setItemMeta(prometa);
-	    genmenu.setItem(0, );
+		ItemStack buffer = new ItemStack(Material.MAP,1);
+		ItemMeta bufferm = buffer.getItemMeta();
+		bufferm.setDisplayName("0");
+		bufferm.addItemFlags(ItemFlag.HIDE_ATTRIBUTES);
+		bufferm.addItemFlags(ItemFlag.HIDE_DESTROYS);
+		bufferm.setCustomModelData(1238);
+		buffer.setItemMeta(bufferm);
+	    genmenu.setItem(12, process);
+	    genmenu.setItem(13, buffer);
+	    genmenu.setItem(14, buffer);
+	    p.openInventory(genmenu);
 	}
+	
 
 }

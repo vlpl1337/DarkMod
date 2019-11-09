@@ -73,7 +73,7 @@ public class Generator {
 	}
 
     public ItemStack getItemStack() {
-		ItemStack genstack = new ItemStack(Material.IRON_BLOCK, 1);
+		ItemStack genstack = new ItemStack(Material.STICK, 1);
 		ItemMeta genmeta = genstack.getItemMeta();
 		genmeta.setDisplayName(ChatColor.YELLOW + name);
 		genmeta.setLore(Arrays.asList(new String[] { "", "§7ID: §6" + id, "§7CMD: §6" + cmd,
@@ -88,7 +88,7 @@ public class Generator {
 	}
 
 	private void updateInfo() {
-		fm.datafile().set("Generators." + xyz, name + ";" + buffer + ";" + xyz);
+		//fm.datafile().set("Generators." + xyz, name + ";" + buffer + ";" + xyz);
 	}
 
 }
