@@ -9,12 +9,12 @@ import org.bukkit.inventory.ItemStack;
 
 import me.darkphantom1337.darkmod.DarkMod;
 
-public class BlockPlace implements Listener {
+public class BlockPlaceListener implements Listener {
 
 	private static DarkMod plugin;
 
 	@SuppressWarnings("static-access")
-	public BlockPlace(DarkMod plugin) {
+	public BlockPlaceListener(DarkMod plugin) {
 		this.plugin = plugin;
 	}
 
