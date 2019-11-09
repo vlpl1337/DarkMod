@@ -1,8 +1,7 @@
-package me.darkphantom1337.anrealmod;
+package me.darkphantom1337.darkmod;
 
 import org.bukkit.Bukkit;
 import org.bukkit.Location;
-import org.bukkit.Material;
 import org.bukkit.block.Block;
 import org.bukkit.block.BlockFace;
 import org.bukkit.event.EventHandler;
@@ -13,10 +12,10 @@ import org.bukkit.event.player.PlayerInteractEvent;
 import org.bukkit.event.player.PlayerJoinEvent;
 import org.bukkit.plugin.java.JavaPlugin;
 
-import me.darkphantom1337.anrealmod.Files.FileManager;
-import me.darkphantom1337.anrealmod.Subjects.Generator;
+import me.darkphantom1337.darkmod.files.FileManager;
+import me.darkphantom1337.darkmod.machines.Generator;
 
-public class AnrealMod extends JavaPlugin implements Listener {
+public class DarkMod extends JavaPlugin implements Listener {
 
 	public FileManager filemgr;
 

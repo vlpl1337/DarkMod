@@ -1,4 +1,4 @@
-package me.darkphantom1337.anrealmod.Files;
+package me.darkphantom1337.darkmod.files;
 
 import java.io.File;
 import java.io.IOException;
@@ -7,14 +7,14 @@ import java.util.ArrayList;
 import org.bukkit.configuration.file.FileConfiguration;
 import org.bukkit.configuration.file.YamlConfiguration;
 
-import me.darkphantom1337.anrealmod.AnrealMod;
+import me.darkphantom1337.darkmod.DarkMod;
 
 public class DataFile {
 
-	private static AnrealMod plugin;
+	private static DarkMod plugin;
 
 	@SuppressWarnings("static-access")
-	public DataFile(AnrealMod plugin) {
+	public DataFile(DarkMod plugin) {
 		this.plugin = plugin;
 	}
 

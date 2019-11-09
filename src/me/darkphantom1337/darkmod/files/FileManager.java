@@ -1,16 +1,16 @@
-package me.darkphantom1337.anrealmod.Files;
+package me.darkphantom1337.darkmod.files;
 
 import org.bukkit.configuration.file.FileConfiguration;
 
-import me.darkphantom1337.anrealmod.AnrealMod;
+import me.darkphantom1337.darkmod.DarkMod;
 
 public class FileManager {
 
-	private static AnrealMod plugin;
+	private static DarkMod plugin;
 	public static DataFile df;
 
 	@SuppressWarnings("static-access")
-	public FileManager(AnrealMod plugin) {
+	public FileManager(DarkMod plugin) {
 		this.plugin = plugin;
 	}
 
@@ -22,7 +22,7 @@ public class FileManager {
 		}
 	}
 
-	public FileConfiguration datafile() {
+	public static FileConfiguration datafile() {
 		return df.getDataFile();
 	}
 

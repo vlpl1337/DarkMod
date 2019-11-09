@@ -1,4 +1,4 @@
-package me.darkphantom1337.anrealmod.Events;
+package me.darkphantom1337.darkmod.events;
 
 import org.bukkit.Material;
 import org.bukkit.block.Block;
@@ -7,14 +7,14 @@ import org.bukkit.event.Listener;
 import org.bukkit.event.block.BlockPlaceEvent;
 import org.bukkit.inventory.ItemStack;
 
-import me.darkphantom1337.anrealmod.AnrealMod;
+import me.darkphantom1337.darkmod.DarkMod;
 
 public class BlockPlace implements Listener {
 
-	private static AnrealMod plugin;
+	private static DarkMod plugin;
 
 	@SuppressWarnings("static-access")
-	public BlockPlace(AnrealMod plugin) {
+	public BlockPlace(DarkMod plugin) {
 		this.plugin = plugin;
 	}
 
@@ -32,7 +32,7 @@ public class BlockPlace implements Listener {
 					int amount = e.getPlayer().getInventory().getItemInHand().getAmount();
 					if (amount == 1) {
 						e.getPlayer().setItemInHand(new ItemStack(Material.AIR));
-						e.getBlock().getLocation().getBlock().setType(Material.Iron);
+						e.getBlock().getLocation().getBlock().setType(null);
 					}
 					else {
 						e.getPlayer().setItemInHand(new ItemStack(e.getItemInHand().getType(), amount - 1));

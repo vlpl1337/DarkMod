@@ -1,4 +1,4 @@
-package me.darkphantom1337.anrealmod.GUI;
+package me.darkphantom1337.darkmod.gui;
 
 import org.bukkit.Bukkit;
 import org.bukkit.Material;

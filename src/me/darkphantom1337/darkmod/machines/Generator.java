@@ -1,4 +1,4 @@
-package me.darkphantom1337.anrealmod.Subjects;
+package me.darkphantom1337.darkmod.machines;
 
 import java.util.Arrays;
 
@@ -8,7 +8,7 @@ import org.bukkit.inventory.ItemFlag;
 import org.bukkit.inventory.ItemStack;
 import org.bukkit.inventory.meta.ItemMeta;
 
-import me.darkphantom1337.anrealmod.Files.FileManager;
+import me.darkphantom1337.darkmod.files.FileManager;
 
 public class Generator {
 
@@ -88,7 +88,7 @@ public class Generator {
 	}
 
 	private void updateInfo() {
-		//fm.datafile().set("Generators." + xyz, name + ";" + buffer + ";" + xyz);
+		fm.datafile().set("Generators." + xyz, name + ";" + buffer + ";" + xyz);
 	}
 
 }
