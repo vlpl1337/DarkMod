@@ -5,6 +5,7 @@ import org.bukkit.event.Listener;
 import org.bukkit.event.player.PlayerJoinEvent;
 
 import me.darkphantom1337.darkmod.DarkMod;
+import me.darkphantom1337.darkmod.machines.Generator;
 
 public class JoinListener implements Listener {
 
@@ -16,7 +17,7 @@ public class JoinListener implements Listener {
 
 	@EventHandler
 	public void onJoinPlayer(PlayerJoinEvent e) {
-
+		e.getPlayer().getInventory().addItem(Generator.getItemStack());
 	}
 
 }
