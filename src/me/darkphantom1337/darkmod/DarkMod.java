@@ -17,6 +17,7 @@ public class DarkMod extends JavaPlugin {
 		getLogger().info("Plugin enabled!");
 		filemgr = new FileManager(this);
 		filemgr.setupAllFiles();
+		
 		Bukkit.getPluginManager().registerEvents(new BlockBreakListener(this), this);
 		Bukkit.getPluginManager().registerEvents(new BlockPlaceListener(this), this);
 		Bukkit.getPluginManager().registerEvents(new InteractListener(this), this);
