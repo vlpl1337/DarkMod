@@ -14,8 +14,8 @@ public class Generator {
 	/*
 	 * Name: Генератор 
 	 * ID: 1337:1 
-	 * Buffer: 4000 
-	 * Dj Out: 25 Dj/s 
+	 * Buffer: 4000 Dj
+	 * Out: 25 Dj/s 
 	 * Generate: 25 Dj/s
 	 * Custom Model Data: 13371 
 	 * --->>>  by DarkPhantom1337
