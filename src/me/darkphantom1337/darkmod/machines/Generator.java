@@ -23,14 +23,13 @@ public class Generator {
 
 	private FileManager fm;
 
-	private static String name = "Генератор", xyz, key, id = "1337:1";
+	private static String name = "Генератор", xyz, id = "1337:1";
 	private static int buffer, maxbuffer = 4000, maxout = 25, maxgen = 25, cmd = 13371;
 
 	@SuppressWarnings("static-access")
-	public Generator(int buffer, String xyz, String key) {
+	public Generator(int buffer, String xyz) {
 		buffer = this.buffer;
 		xyz = this.xyz;
-		key = this.key;
 		updateInfo();
 	}
 
@@ -62,10 +61,6 @@ public class Generator {
 
 	public String getXYZ() {
 		return xyz;
-	}
-
-	public String getKey() {
-		return key;
 	}
 
 	public String getId() {
