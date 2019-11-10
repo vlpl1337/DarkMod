@@ -78,7 +78,6 @@ public class Generator {
 	public int getCustomModelData() {
 		return cmd;
 	}
-
 	public static ItemStack getItemStack() {
 		ItemStack genstack = new ItemStack(Material.STICK, 1);
 		ItemMeta genmeta = genstack.getItemMeta();
