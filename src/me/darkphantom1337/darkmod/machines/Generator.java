@@ -93,7 +93,7 @@ public class Generator {
 
 	@SuppressWarnings("static-access")
 	private void updateInfo() {
-		fm.datafile().set("Generators." + xyz, name + ";" + buffer + ";" + key);
+		fm.datafile().set("Generators." + xyz, name + ";" + buffer);
 	}
 
 }
